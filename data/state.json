@@ -17538,5 +17538,45 @@
       "md": "data/2026-11-15-woo-besluit-verzoek-gegevensuitwisseling-schuldhulpverlening-apeldoorn/2026-11-15-woo-besluit-2026120.md",
       "json": "data/2026-11-15-woo-besluit-verzoek-gegevensuitwisseling-schuldhulpverlening-apeldoorn/2026-11-15-woo-besluit-2026120.json"
     }
+  },
+  "https://www.uwv.nl/assets-kai/files/1d242a63-083a-4996-bca1-939643e62d00/woo-besluit-2026124.pdf": {
+    "publication_slug": "2026-11-23-woo-besluit-samenwerking-uwv-en-isd-bollenstreek",
+    "pdf_slug": "2026-11-23-woo-besluit-2026124",
+    "sha256": "7ddf822c2425c7c726f3338e2ce3516f5d85eae45e368972dc7db2f2404d44ff",
+    "retrieved_at": "2026-11-30T18:03:59+00:00",
+    "paths": {
+      "md": "data/2026-11-23-woo-besluit-samenwerking-uwv-en-isd-bollenstreek/2026-11-23-woo-besluit-2026124.md",
+      "json": "data/2026-11-23-woo-besluit-samenwerking-uwv-en-isd-bollenstreek/2026-11-23-woo-besluit-2026124.json"
+    }
+  },
+  "https://www.uwv.nl/assets-kai/files/a9a8f3a7-3a17-4061-8e77-81692a9c2ed2/loonwaardebepalingen-isd-bollenstreek-0553-periode-01012017-31122020.pdf": {
+    "publication_slug": "2026-11-23-woo-besluit-samenwerking-uwv-en-isd-bollenstreek",
+    "pdf_slug": "2026-11-23-loonwaardebepalingen-isd-bollenstreek-0553-periode-01012017-31122020",
+    "sha256": "adec95b1e667d1a8579bb1356325244d46b2cf9a6e64fd9485f3abcc9c62ebb9",
+    "retrieved_at": "2026-11-30T18:04:00+00:00",
+    "paths": {
+      "md": "data/2026-11-23-woo-besluit-samenwerking-uwv-en-isd-bollenstreek/2026-11-23-loonwaardebepalingen-isd-bollenstreek-0553-periode-01012017-31122020.md",
+      "json": "data/2026-11-23-woo-besluit-samenwerking-uwv-en-isd-bollenstreek/2026-11-23-loonwaardebepalingen-isd-bollenstreek-0553-periode-01012017-31122020.json"
+    }
+  },
+  "https://www.uwv.nl/assets-kai/files/8f409d0b-1e0b-465c-b6a9-d2a32aa4a967/woo-besluit-2026123.pdf": {
+    "publication_slug": "2026-11-23-woo-besluit-geldstromen-en-terugbetalingen-van-starterskredieten",
+    "pdf_slug": "2026-11-23-woo-besluit-2026123",
+    "sha256": "60afb66e34e8d54ba9f1804c73835d6cb4438f5733bf26edf9044a6418fe6d78",
+    "retrieved_at": "2026-11-30T18:04:02+00:00",
+    "paths": {
+      "md": "data/2026-11-23-woo-besluit-geldstromen-en-terugbetalingen-van-starterskredieten/2026-11-23-woo-besluit-2026123.md",
+      "json": "data/2026-11-23-woo-besluit-geldstromen-en-terugbetalingen-van-starterskredieten/2026-11-23-woo-besluit-2026123.json"
+    }
+  },
+  "https://www.uwv.nl/assets-kai/files/f8be38e4-b190-4c51-8b28-58befb88a68d/woo-verzoek-starterskrediet.pdf": {
+    "publication_slug": "2026-11-23-woo-besluit-geldstromen-en-terugbetalingen-van-starterskredieten",
+    "pdf_slug": "2026-11-23-woo-verzoek-starterskrediet",
+    "sha256": "106e6b1fe02f54244db53517c85f4a3363264b16527b55e4552418295fa0f7c3",
+    "retrieved_at": "2026-11-30T18:04:03+00:00",
+    "paths": {
+      "md": "data/2026-11-23-woo-besluit-geldstromen-en-terugbetalingen-van-starterskredieten/2026-11-23-woo-verzoek-starterskrediet.md",
+      "json": "data/2026-11-23-woo-besluit-geldstromen-en-terugbetalingen-van-starterskredieten/2026-11-23-woo-verzoek-starterskrediet.json"
+    }
   }
 }
