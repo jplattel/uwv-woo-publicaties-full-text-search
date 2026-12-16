@@ -17768,5 +17768,25 @@
       "md": "data/2026-12-06-woo-besluiten-over-misbruik-van-recht/2026-12-06-woo-besluit-2026195.md",
       "json": "data/2026-12-06-woo-besluiten-over-misbruik-van-recht/2026-12-06-woo-besluit-2026195.json"
     }
+  },
+  "https://www.uwv.nl/assets-kai/files/858bec30-b45c-4a79-b5f4-6a309b77a42c/woo-besluit-2026150.pdf": {
+    "publication_slug": "2026-12-13-woo-besluit-selectiecriteria-en-mogelijk-discriminatoire-werking",
+    "pdf_slug": "2026-12-13-woo-besluit-2026150",
+    "sha256": "9f5a3c451b5abc92210ad6c202676396c952d047953d67fbe5bafdcb83679865",
+    "retrieved_at": "2026-12-16T01:49:39+00:00",
+    "paths": {
+      "md": "data/2026-12-13-woo-besluit-selectiecriteria-en-mogelijk-discriminatoire-werking/2026-12-13-woo-besluit-2026150.md",
+      "json": "data/2026-12-13-woo-besluit-selectiecriteria-en-mogelijk-discriminatoire-werking/2026-12-13-woo-besluit-2026150.json"
+    }
+  },
+  "https://www.uwv.nl/assets-kai/files/75263926-13f8-4f90-925d-c76d61521c3f/woo-besluit-2026130.pdf": {
+    "publication_slug": "2026-11-18-woo-besluit-afschaffing-en-beperking-dwangsommen",
+    "pdf_slug": "2026-11-18-woo-besluit-2026130",
+    "sha256": "fa94cbc2aa36b3f60b5e8578dd4bb03e0bc0306d04d974aeaa148e409bfc30a3",
+    "retrieved_at": "2026-12-16T01:49:48+00:00",
+    "paths": {
+      "md": "data/2026-11-18-woo-besluit-afschaffing-en-beperking-dwangsommen/2026-11-18-woo-besluit-2026130.md",
+      "json": "data/2026-11-18-woo-besluit-afschaffing-en-beperking-dwangsommen/2026-11-18-woo-besluit-2026130.json"
+    }
   }
 }
