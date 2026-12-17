@@ -1,0 +1,2213 @@
+{
+  "source_id": "2026-12-10-woo-besluit-herbeoordelingen-wajong/2026-12-10-arbeidsdeskundig-onderzoek",
+  "publication_slug": "2026-12-10-woo-besluit-herbeoordelingen-wajong",
+  "pdf_slug": "2026-12-10-arbeidsdeskundig-onderzoek",
+  "source_page_url": "https://www.uwv.nl/nl/wet-open-overheid/woo-publicaties/2026/woo-besluit-herbeoordelingen-wajong",
+  "pdf_url": "https://www.uwv.nl/assets-kai/files/e6a0a9cb-82bc-473a-b020-f19d74867dbb/arbeidsdeskundig-onderzoek.pdf",
+  "publication_title": "Woo-besluit over herbeoordelingen Wajong",
+  "publication_date": "2026-12-10T23:00:00Z",
+  "publication_type": "WOO publicatie",
+  "pdf_label": "Arbeidsdeskundig onderzoek (PDF, 610 kB)",
+  "retrieved_at": "2026-12-17T12:22:52+00:00",
+  "sha256": "723fdd57d96895e7f6b2568f6cb93d922bfc3fa2b86e74e401517fd40644fa4b",
+  "page_count": 2,
+  "ocr_used": false,
+  "blocks": [
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        36.0,
+        101.0,
+        326.0,
+        106.0
+      ],
+      "text": "Home Proces onderzoeken",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        81.0,
+        101.01,
+        289.0,
+        107.01
+      ],
+      "text": "Wajong Arbeidsvermogen Herbeoordeling Wajong Arbeidsdeskundig",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        55.0,
+        103.0,
+        237.5,
+        106.0
+      ],
+      "text": "» » »",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        104.0,
+        103.0,
+        108.0,
+        107.0
+      ],
+      "text": "en",
+      "source": "text"
+    },
+    {
+      "type": "heading",
+      "page": 1,
+      "bbox": [
+        48.0,
+        208.01,
+        95.14,
+        221.01
+      ],
+      "text": "Proces",
+      "source": "text"
+    },
+    {
+      "type": "heading",
+      "page": 1,
+      "bbox": [
+        108.0,
+        208.02,
+        158.57,
+        225.02
+      ],
+      "text": "Wajong",
+      "source": "text"
+    },
+    {
+      "type": "heading",
+      "page": 1,
+      "bbox": [
+        196.0,
+        208.02,
+        329.12,
+        226.02
+      ],
+      "text": "Arbeidsvermogen",
+      "source": "text"
+    },
+    {
+      "type": "heading",
+      "page": 1,
+      "bbox": [
+        173.0,
+        211.01,
+        185.0,
+        221.01
+      ],
+      "text": "en",
+      "source": "text"
+    },
+    {
+      "type": "heading",
+      "page": 1,
+      "bbox": [
+        171.0,
+        245.01,
+        248.92,
+        257.01
+      ],
+      "text": "onderzoeken",
+      "source": "text"
+    },
+    {
+      "type": "heading",
+      "page": 1,
+      "bbox": [
+        47.0,
+        245.01,
+        159.0,
+        260.01
+      ],
+      "text": "Arbeidsdeskundig",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        63.0,
+        277.01,
+        87.5,
+        283.01
+      ],
+      "text": "Plannen",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        93.0,
+        277.01,
+        124.5,
+        285.01
+      ],
+      "text": "spreekuur",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        54.0,
+        278.01,
+        57.0,
+        284.01
+      ],
+      "text": "<",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        63.0,
+        291.01,
+        130.46,
+        298.01
+      ],
+      "text": "Medisch beoordelen",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        54.0,
+        292.01,
+        57.0,
+        298.01
+      ],
+      "text": "<",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        53.0,
+        305.01,
+        109.47,
+        312.01
+      ],
+      "text": "Procesinformatie",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        115.0,
+        306.01,
+        147.0,
+        314.01
+      ],
+      "text": "Algemeen",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        52.0,
+        334.01,
+        61.75,
+        340.01
+      ],
+      "text": "Wie",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        304.0,
+        334.01,
+        368.22,
+        342.01
+      ],
+      "text": "Arbeidsdeskundige",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        53.0,
+        348.01,
+        316.0,
+        354.01
+      ],
+      "text": "Divisie SMZ",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        315.0,
+        362.01,
+        392.29,
+        368.01
+      ],
+      "text": "onderzoekt of de cliënt",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        461.0,
+        362.01,
+        476.0,
+        369.01
+      ],
+      "text": "heeft",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        52.0,
+        362.01,
+        489.0,
+        370.01
+      ],
+      "text": "Samenvatting verdienvermogen (bij",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        304.0,
+        363.01,
+        310.0,
+        369.01
+      ],
+      "text": "Je",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        494.0,
+        363.01,
+        521.13,
+        371.01
+      ],
+      "text": "oWajong",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        527.0,
+        364.0,
+        532.33,
+        369.0
+      ],
+      "text": "en",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        342.0,
+        376.01,
+        529.4,
+        382.01
+      ],
+      "text": "Je is niet",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        353.0,
+        376.01,
+        513.25,
+        383.01
+      ],
+      "text": "beoordeelt of als dat",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        304.0,
+        376.01,
+        467.19,
+        384.01
+      ],
+      "text": "nWajong). arbeidsvermogen",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        402.0,
+        378.0,
+        487.33,
+        383.0
+      ],
+      "text": "er en",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        304.0,
+        390.01,
+        411.33,
+        396.01
+      ],
+      "text": "het dat duurzaam is",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        338.0,
+        390.01,
+        351.67,
+        397.01
+      ],
+      "text": "is, of",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        317.0,
+        390.01,
+        528.29,
+        398.01
+      ],
+      "text": "geval (oWajong nWajong Wajong",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        452.0,
+        392.0,
+        500.33,
+        397.0
+      ],
+      "text": "en en",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        304.0,
+        403.01,
+        511.52,
+        411.01
+      ],
+      "text": "2015). (oordeelsvorming).",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        329.0,
+        404.01,
+        388.33,
+        410.01
+      ],
+      "text": "Je in",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        339.0,
+        404.01,
+        442.55,
+        411.01
+      ],
+      "text": "verwerkt dat rapportage",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        393.0,
+        405.0,
+        402.0,
+        410.0
+      ],
+      "text": "een",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        53.0,
+        418.01,
+        68.0,
+        426.01
+      ],
+      "text": "Input",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        315.0,
+        432.01,
+        360.23,
+        440.01
+      ],
+      "text": "Overgedragen",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        53.0,
+        433.01,
+        409.67,
+        439.01
+      ],
+      "text": "Intern VA",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        306.0,
+        434.0,
+        307.5,
+        437.0
+      ],
+      "text": "e",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        366.0,
+        434.0,
+        398.0,
+        439.0
+      ],
+      "text": "casus van",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        315.0,
+        446.01,
+        367.5,
+        454.01
+      ],
+      "text": "Signaal Simplex",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        306.0,
+        448.0,
+        307.5,
+        451.0
+      ],
+      "text": "«",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        345.0,
+        460.01,
+        370.2,
+        466.01
+      ],
+      "text": "Facilitor",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        315.0,
+        460.01,
+        339.5,
+        468.01
+      ],
+      "text": "Melding",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        306.0,
+        462.0,
+        307.5,
+        465.0
+      ],
+      "text": "e",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        372.0,
+        474.01,
+        376.0,
+        480.01
+      ],
+      "text": "in",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        380.0,
+        474.01,
+        430.4,
+        481.01
+      ],
+      "text": "Casusoverzicht",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        314.0,
+        474.01,
+        365.56,
+        482.01
+      ],
+      "text": "Vraagstellingen",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        306.0,
+        476.0,
+        307.5,
+        479.0
+      ],
+      "text": "e",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        468.0,
+        487.01,
+        517.69,
+        494.01
+      ],
+      "text": "intakeformulier",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        314.0,
+        487.01,
+        392.85,
+        495.01
+      ],
+      "text": "_Administratief-juridisch",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        523.0,
+        488.01,
+        538.0,
+        494.01
+      ],
+      "text": "in EA",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        410.0,
+        488.01,
+        462.89,
+        496.01
+      ],
+      "text": "multidisciplinair",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        399.0,
+        489.0,
+        404.33,
+        494.0
+      ],
+      "text": "en",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        306.0,
+        490.0,
+        307.5,
+        493.0
+      ],
+      "text": "e",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        315.0,
+        501.01,
+        363.29,
+        509.01
+      ],
+      "text": "Klantgegevens",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        369.0,
+        502.01,
+        383.0,
+        508.01
+      ],
+      "text": "in EA",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        306.0,
+        503.0,
+        307.5,
+        506.0
+      ],
+      "text": "e",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        426.0,
+        515.01,
+        445.17,
+        521.01
+      ],
+      "text": "BRaVo",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        314.0,
+        515.01,
+        378.22,
+        523.01
+      ],
+      "text": "Arbeidsdeskundige",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        385.0,
+        516.01,
+        419.55,
+        523.01
+      ],
+      "text": "rapportage",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        306.0,
+        517.0,
+        307.5,
+        520.0
+      ],
+      "text": "e",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        456.0,
+        529.01,
+        470.0,
+        535.01
+      ],
+      "text": "in EA",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        314.0,
+        529.01,
+        408.23,
+        537.01
+      ],
+      "text": "verzekeringsgeneeskundige",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        415.0,
+        530.01,
+        449.55,
+        537.01
+      ],
+      "text": "rapportage",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        306.0,
+        531.0,
+        307.5,
+        534.0
+      ],
+      "text": "e",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 1,
+      "bbox": [
+        52.0,
+        544.01,
+        70.86,
+        550.01
+      ],
+      "text": "Acties",
+      "source": "text"
+    },
+    {
+      "type": "heading",
+      "page": 2,
+      "bbox": [
+        242.0,
+        33.01,
+        304.1,
+        45.01
+      ],
+      "text": "onderzoek",
+      "source": "text"
+    },
+    {
+      "type": "heading",
+      "page": 2,
+      "bbox": [
+        120.0,
+        33.01,
+        230.11,
+        48.01
+      ],
+      "text": "arbeidsdeskundig",
+      "source": "text"
+    },
+    {
+      "type": "heading",
+      "page": 2,
+      "bbox": [
+        53.0,
+        34.01,
+        108.8,
+        45.01
+      ],
+      "text": "Uitvoeren",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        52.0,
+        57.01,
+        62.5,
+        63.01
+      ],
+      "text": "Aan",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        69.0,
+        57.01,
+        534.0,
+        64.01
+      ],
+      "text": "de hand de beeld de cliënt beantwoordt de de intake",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        166.0,
+        57.01,
+        510.84,
+        65.01
+      ],
+      "text": "je je arbeidsdeskundige multidisciplinaire",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        99.0,
+        59.0,
+        438.0,
+        64.0
+      ],
+      "text": "van casus vorm een van en van",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        403.0,
+        59.01,
+        423.57,
+        65.01
+      ],
+      "text": "vragen",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        76.0,
+        71.01,
+        490.33,
+        77.01
+      ],
+      "text": "Als dat is de de de",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        53.0,
+        71.01,
+        463.29,
+        79.01
+      ],
+      "text": "(MDI). nodig overleg je verzekeringsarts procesbegeleider vraagstelling beantwoording",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        169.0,
+        72.01,
+        178.75,
+        78.01
+      ],
+      "text": "met",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        256.0,
+        73.0,
+        479.0,
+        78.0
+      ],
+      "text": "en over en van",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        495.0,
+        73.01,
+        517.75,
+        79.01
+      ],
+      "text": "vragen.",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        408.0,
+        92.01,
+        526.84,
+        100.01
+      ],
+      "text": "(zie Participatiewet).",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        52.0,
+        93.01,
+        324.33,
+        99.01
+      ],
+      "text": "Je beoordeelt het de cliënt de hand de 4 criteria",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        116.0,
+        93.01,
+        465.73,
+        101.01
+      ],
+      "text": "arbeidsvermogen arbeidsvermogen Compendium",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        180.0,
+        94.0,
+        339.0,
+        99.0
+      ],
+      "text": "van aan van van",
+      "source": "text"
+    },
+    {
+      "type": "heading",
+      "page": 2,
+      "bbox": [
+        323.0,
+        105.01,
+        383.57,
+        116.01
+      ],
+      "text": "Wetsuitleg Wajong",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        63.0,
+        106.01,
+        413.33,
+        113.01
+      ],
+      "text": "beoordeelt het het handboek de",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        116.0,
+        106.01,
+        213.78,
+        114.01
+      ],
+      "text": "verdienvermogen beginsel",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        52.0,
+        107.01,
+        454.0,
+        113.01
+      ],
+      "text": "Je in met CBBS. Zie criteria AO.",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        390.0,
+        108.0,
+        402.8,
+        113.0
+      ],
+      "text": "voor",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        71.0,
+        128.01,
+        154.0,
+        134.01
+      ],
+      "text": "de de",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        159.0,
+        128.01,
+        187.44,
+        136.01
+      ],
+      "text": "volgende",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        52.0,
+        129.01,
+        224.0,
+        135.01
+      ],
+      "text": "Voor acties uit:",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        82.0,
+        129.01,
+        143.0,
+        137.01
+      ],
+      "text": "o/nWajong je",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        123.0,
+        130.0,
+        135.0,
+        135.0
+      ],
+      "text": "voer",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        53.0,
+        150.01,
+        179.25,
+        156.01
+      ],
+      "text": "Plannen dat",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        84.0,
+        150.01,
+        213.0,
+        158.01
+      ],
+      "text": "werkplekonderzoek (als nodig is)",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        52.0,
+        164.01,
+        535.33,
+        170.01
+      ],
+      "text": "Je alle betrokkenen Het doel het is maken de",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        63.0,
+        164.01,
+        475.77,
+        172.01
+      ],
+      "text": "plant werkplekonderzoek. werkplekonderzoek goede beschrijving",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        83.0,
+        165.01,
+        485.67,
+        171.01
+      ],
+      "text": "met te",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        159.0,
+        166.0,
+        525.0,
+        171.0
+      ],
+      "text": "een van om een van",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        103.0,
+        178.01,
+        170.38,
+        184.01
+      ],
+      "text": "arbeid de cliënt.",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        53.0,
+        178.01,
+        97.0,
+        186.01
+      ],
+      "text": "maatgevende",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        126.0,
+        179.0,
+        135.0,
+        184.0
+      ],
+      "text": "van",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        63.0,
+        191.01,
+        213.5,
+        198.01
+      ],
+      "text": "hoeft de meestal bezoeken.",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        94.0,
+        191.01,
+        121.56,
+        199.01
+      ],
+      "text": "werkplek",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        52.0,
+        192.01,
+        177.67,
+        198.01
+      ],
+      "text": "Je niet te",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        52.0,
+        213.01,
+        175.6,
+        219.01
+      ],
+      "text": "Vaststellen conclusie",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        106.0,
+        213.01,
+        139.3,
+        221.01
+      ],
+      "text": "bespreken",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        95.0,
+        215.0,
+        100.33,
+        220.0
+      ],
+      "text": "en",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        52.0,
+        227.01,
+        414.25,
+        233.01
+      ],
+      "text": "Je informeert de cliënt telefonisch de uitkomst of dat wordt het",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        245.0,
+        227.01,
+        451.73,
+        235.01
+      ],
+      "text": "je hij uitgenodigd spreekuur.",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        254.0,
+        228.01,
+        269.0,
+        235.01
+      ],
+      "text": "zorgt",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        176.0,
+        229.0,
+        400.8,
+        234.0
+      ],
+      "text": "over ervoor voor",
+      "source": "text"
+    },
+    {
+      "type": "heading",
+      "page": 2,
+      "bbox": [
+        52.0,
+        250.01,
+        106.22,
+        262.01
+      ],
+      "text": "Afronden",
+      "source": "text"
+    },
+    {
+      "type": "heading",
+      "page": 2,
+      "bbox": [
+        118.0,
+        252.01,
+        183.46,
+        265.01
+      ],
+      "text": "rapportage",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        52.0,
+        275.01,
+        309.25,
+        281.01
+      ],
+      "text": "Je in is.",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        140.0,
+        275.01,
+        159.33,
+        282.01
+      ],
+      "text": "dat de",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        63.0,
+        275.01,
+        297.57,
+        283.01
+      ],
+      "text": "registreert Simplex arbeidsdeskundige beoordeling gereed",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        53.0,
+        297.01,
+        73.57,
+        305.01
+      ],
+      "text": "Output",
+      "source": "text"
+    },
+    {
+      "type": "heading",
+      "page": 2,
+      "bbox": [
+        51.0,
+        310.01,
+        69.86,
+        321.01
+      ],
+      "text": "Cliënt",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        304.0,
+        311.01,
+        492.6,
+        318.01
+      ],
+      "text": "Telefonisch of informeren conclusie",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        367.0,
+        311.01,
+        398.5,
+        319.01
+      ],
+      "text": "spreekuur",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        445.0,
+        313.0,
+        457.0,
+        318.0
+      ],
+      "text": "over",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        356.0,
+        313.01,
+        362.0,
+        319.01
+      ],
+      "text": "op",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        304.0,
+        333.01,
+        329.78,
+        339.01
+      ],
+      "text": "Brieven:",
+      "source": "text"
+    },
+    {
+      "type": "heading",
+      "page": 2,
+      "bbox": [
+        315.0,
+        355.01,
+        356.25,
+        361.01
+      ],
+      "text": "SWAIB41-02:",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        413.0,
+        355.01,
+        426.33,
+        362.01
+      ],
+      "text": "brief",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        363.0,
+        355.01,
+        535.29,
+        363.01
+      ],
+      "text": "Begeleidende bij oWaj Wajong",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        441.0,
+        356.01,
+        477.67,
+        363.01
+      ],
+      "text": "rapportage,",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        306.0,
+        357.0,
+        307.5,
+        360.0
+      ],
+      "text": "e",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        503.0,
+        357.0,
+        508.33,
+        362.0
+      ],
+      "text": "en",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        315.0,
+        369.01,
+        328.6,
+        375.01
+      ],
+      "text": "2010",
+      "source": "text"
+    },
+    {
+      "type": "heading",
+      "page": 2,
+      "bbox": [
+        315.0,
+        383.01,
+        465.67,
+        389.01
+      ],
+      "text": "SWAIB41-01: AD",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        362.0,
+        383.01,
+        452.75,
+        391.01
+      ],
+      "text": "VA-rapportage, uitnodiging",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        306.0,
+        385.0,
+        307.5,
+        388.0
+      ],
+      "text": "e",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        53.0,
+        397.01,
+        453.17,
+        403.01
+      ],
+      "text": "Intern in BRaVo",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        314.0,
+        397.01,
+        378.22,
+        405.01
+      ],
+      "text": "Arbeidsdeskundige",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        385.0,
+        398.01,
+        419.55,
+        405.01
+      ],
+      "text": "rapportage",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        306.0,
+        399.0,
+        307.5,
+        402.0
+      ],
+      "text": "e",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        381.0,
+        410.01,
+        429.75,
+        418.01
+      ],
+      "text": "(en begeleider)",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        359.0,
+        411.01,
+        522.4,
+        417.01
+      ],
+      "text": "cliënt in AGP Casusoverzicht",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        315.0,
+        411.01,
+        353.5,
+        419.01
+      ],
+      "text": "Id-gegevens",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        461.0,
+        412.0,
+        466.33,
+        417.0
+      ],
+      "text": "en",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        306.0,
+        413.0,
+        307.5,
+        416.0
+      ],
+      "text": "e",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        359.0,
+        425.01,
+        382.2,
+        431.01
+      ],
+      "text": "in CBBS",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        315.0,
+        425.01,
+        353.77,
+        433.01
+      ],
+      "text": "Registraties",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        306.0,
+        427.0,
+        307.5,
+        430.0
+      ],
+      "text": "e",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        315.0,
+        438.01,
+        467.75,
+        446.01
+      ],
+      "text": "Overdragen (eventueel TO)",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        395.0,
+        439.01,
+        453.5,
+        445.01
+      ],
+      "text": "VA via",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        306.0,
+        440.0,
+        307.5,
+        443.0
+      ],
+      "text": "«",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        357.0,
+        440.0,
+        389.75,
+        445.0
+      ],
+      "text": "casus aan",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        52.0,
+        453.01,
+        101.21,
+        461.01
+      ],
+      "text": "Systeemacties",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        175.0,
+        467.01,
+        271.25,
+        473.01
+      ],
+      "text": "via het in EA.",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        63.0,
+        467.01,
+        248.6,
+        475.01
+      ],
+      "text": "Opslaan kopie identiteitsbewijs invoersjabloon",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        55.0,
+        469.0,
+        56.5,
+        472.0
+      ],
+      "text": "e",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        171.0,
+        481.01,
+        197.5,
+        487.01
+      ],
+      "text": "in CBBS.",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        105.0,
+        481.01,
+        164.73,
+        488.01
+      ],
+      "text": "maatmaninkomen",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        63.0,
+        481.01,
+        98.46,
+        489.01
+      ],
+      "text": "Vastleggen",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        55.0,
+        483.0,
+        56.5,
+        486.0
+      ],
+      "text": "e",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        164.0,
+        495.01,
+        327.43,
+        501.01
+      ],
+      "text": "in in BRaVo.",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        256.0,
+        495.01,
+        290.55,
+        502.01
+      ],
+      "text": "rapportage",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        63.0,
+        495.01,
+        250.28,
+        503.01
+      ],
+      "text": "Vastleggen bevindingen arbeidsdeskundige",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        105.0,
+        496.0,
+        181.0,
+        501.0
+      ],
+      "text": "van een",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        55.0,
+        497.0,
+        56.5,
+        500.0
+      ],
+      "text": "e",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        53.0,
+        509.01,
+        98.23,
+        517.01
+      ],
+      "text": "Hulpmiddelen",
+      "source": "text"
+    },
+    {
+      "type": "heading",
+      "page": 2,
+      "bbox": [
+        53.0,
+        522.01,
+        83.6,
+        533.01
+      ],
+      "text": "Overzicht",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        304.0,
+        523.01,
+        349.23,
+        529.01
+      ],
+      "text": "Documentatie",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        369.0,
+        523.01,
+        413.92,
+        531.01
+      ],
+      "text": "UWV-systeem",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        356.0,
+        525.01,
+        364.25,
+        531.01
+      ],
+      "text": "per",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        158.0,
+        537.01,
+        191.63,
+        544.01
+      ],
+      "text": "informatie",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        113.0,
+        538.01,
+        152.42,
+        544.01
+      ],
+      "text": "aanvullende",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        52.0,
+        538.01,
+        107.14,
+        546.01
+      ],
+      "text": "Wettelijke basis,",
+      "source": "text"
+    },
+    {
+      "type": "heading",
+      "page": 2,
+      "bbox": [
+        52.0,
+        550.01,
+        88.67,
+        561.01
+      ],
+      "text": "Toelichting",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        315.0,
+        552.01,
+        342.13,
+        560.01
+      ],
+      "text": "oWajong",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        306.0,
+        554.0,
+        307.5,
+        557.0
+      ],
+      "text": "e",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        52.0,
+        594.01,
+        97.5,
+        600.01
+      ],
+      "text": "Wetsartikelen",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        54.0,
+        608.01,
+        57.0,
+        614.01
+      ],
+      "text": "<",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        63.0,
+        608.01,
+        87.5,
+        615.01
+      ],
+      "text": "Plannen",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        93.0,
+        608.01,
+        124.5,
+        616.01
+      ],
+      "text": "spreekuur",
+      "source": "text"
+    },
+    {
+      "type": "paragraph",
+      "page": 2,
+      "bbox": [
+        54.0,
+        622.01,
+        130.45,
+        628.01
+      ],
+      "text": "< Medisch beoordelen",
+      "source": "text"
+    }
+  ]
+}
